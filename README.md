@@ -13,16 +13,18 @@ across major Five European cities using historical air quality and meteorologica
 - Historical air quality data
 - Meteorological data via Meteostat API
 - Cities: Dublin, London, Paris, Berlin, Madrid
-
-## Models Used
+## Models
 - Linear Regression (baseline)
 - LightGBM (short-term forecasting)
-- LSTM (sequence modeling for longer horizons)
+- LSTM (sequence modeling)
 
-## Key Results
-- LightGBM outperformed classical models for 1–6 hour forecasts
-- Captured diurnal and traffic-related pollution patterns
-- Achieved low MAE and strong R² across multiple cities
+## Results
+- LightGBM performed best for 1–6 hour forecasts
+- Captured diurnal pollution patterns
+- Stable predictions across multiple EU cities
+
+## Visual Outputs
+See `/figures` for forecast plots and comparisons.
 
 ## Tech Stack
 Python, Pandas, Scikit-learn, LightGBM, SQL, Flask, Meteostat API
@@ -30,7 +32,6 @@ Python, Pandas, Scikit-learn, LightGBM, SQL, Flask, Meteostat API
 ## Project Structure
 - `/notebooks` – exploration and experiments
 - `/src` – data pipeline and modeling code
-- `/app` – Flask application for predictions
 
 ## Author
 Pavan Janigala | MSc Data Science
